@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		471CB3E72E8DFF410078CD07 /* SteppTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SteppTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		471CB3E72E8DFF410078CD07 /* StepTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StepTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		471CB3E92E8DFF410078CD07 /* SteppTracker */ = {
+		471CB3E92E8DFF410078CD07 /* StepTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SteppTracker;
+			path = StepTracker;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		471CB3DE2E8DFF410078CD07 = {
 			isa = PBXGroup;
 			children = (
-				471CB3E92E8DFF410078CD07 /* SteppTracker */,
+				471CB3E92E8DFF410078CD07 /* StepTracker */,
 				471CB3E82E8DFF410078CD07 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		471CB3E82E8DFF410078CD07 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				471CB3E72E8DFF410078CD07 /* SteppTracker.app */,
+				471CB3E72E8DFF410078CD07 /* StepTracker.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		471CB3E62E8DFF410078CD07 /* SteppTracker */ = {
+		471CB3E62E8DFF410078CD07 /* StepTracker */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 471CB3F22E8DFF410078CD07 /* Build configuration list for PBXNativeTarget "SteppTracker" */;
+			buildConfigurationList = 471CB3F22E8DFF410078CD07 /* Build configuration list for PBXNativeTarget "StepTracker" */;
 			buildPhases = (
 				471CB3E32E8DFF410078CD07 /* Sources */,
 				471CB3E42E8DFF410078CD07 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				471CB3E92E8DFF410078CD07 /* SteppTracker */,
+				471CB3E92E8DFF410078CD07 /* StepTracker */,
 			);
-			name = SteppTracker;
+			name = StepTracker;
 			packageProductDependencies = (
 			);
 			productName = SteppTracker;
-			productReference = 471CB3E72E8DFF410078CD07 /* SteppTracker.app */;
+			productReference = 471CB3E72E8DFF410078CD07 /* StepTracker.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 471CB3E22E8DFF410078CD07 /* Build configuration list for PBXProject "SteppTracker" */;
+			buildConfigurationList = 471CB3E22E8DFF410078CD07 /* Build configuration list for PBXProject "StepTracker" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				471CB3E62E8DFF410078CD07 /* SteppTracker */,
+				471CB3E62E8DFF410078CD07 /* StepTracker */,
 			);
 		};
 /* End PBXProject section */
@@ -249,10 +249,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A3PF3W86P6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMotionUsageDescription = "Allow $(PRODUCT_NAME) to access your device motion data to provide fitness tracking features";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -265,6 +268,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = SDGKU.com.SteppTracker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -280,10 +284,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A3PF3W86P6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMotionUsageDescription = "Allow $(PRODUCT_NAME) to access your device motion data to provide fitness tracking features";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -296,6 +303,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = SDGKU.com.SteppTracker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -309,7 +317,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		471CB3E22E8DFF410078CD07 /* Build configuration list for PBXProject "SteppTracker" */ = {
+		471CB3E22E8DFF410078CD07 /* Build configuration list for PBXProject "StepTracker" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				471CB3F02E8DFF410078CD07 /* Debug */,
@@ -318,7 +326,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		471CB3F22E8DFF410078CD07 /* Build configuration list for PBXNativeTarget "SteppTracker" */ = {
+		471CB3F22E8DFF410078CD07 /* Build configuration list for PBXNativeTarget "StepTracker" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				471CB3F32E8DFF410078CD07 /* Debug */,
